@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Etiketleri -->
+    <title>Modern Web Tasarımı ve Semantik Etiketler Örneği</title>
+    <meta name="description" content="Web tasarımında SEO uyumlu semantik HTML5 etiketlerinin, bağlantıların ve görsellerin nasıl kullanılacağını gösteren örnek uygulama.">
+    <meta name="keywords" content="web tasarımı, semantik etiketler, seo uyumlu site, html5, a href, img">
+    <meta name="author" content="Yazılım Asistanı">
+
+    <!-- CSS Dosyası Bağlantısı -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HEADER (Üst Bilgi / Navigasyon Alanı) -->
+    <header class="site-header">
+        <div class="logo">
+            <!-- SEO için h1 etiketi ve logoda alt attribute kullanımı -->
+            <a href="index.html">
+                <img src="logo.png" alt="Şirket Logosu - Ana Sayfa" width="150" height="50">
+            </a>
+        </div>
+        
+        <!-- NAV (Site İçi Bağlantılar) -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#anasayfa" title="Ana Sayfa">Ana Sayfa</a></li>
+                <li><a href="#hizmetler" title="Hizmetlerimizi İnceleyin">Hizmetler</a></li>
+                <li><a href="#blog" title="Blog Yazıları">Blog</a></li>
+                <li><a href="#iletisim" title="İletişime Geçin">İletişim</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ANA İÇERİK ALANI -->
+    <main>
+
+        <!-- 2. SECTION (Giriş / Banner Alanı) -->
+        <section id="anasayfa" class="hero-section">
+            <div class="hero-content">
+                <h1>SEO Uyumlu Modern Web Tasarımı</h1>
+                <p>Arama motorlarında üst sıralara çıkmak için doğru semantik etiketleri ve hızlı arayüzleri tercih edin.</p>
+                <a href="#iletisim" class="btn-primary">Hemen Başlayın</a>
+            </div>
+            <div class="hero-image">
+                <img src="web-tasarim-ornek.jpg" alt="Bilgisayar ekranında modern web tasarımı yapan bir geliştirici" loading="lazy">
+            </div>
+        </section>
+
+        <!-- 3. SECTION (Hizmetler / İçerik Gruplama) -->
+        <section id="hizmetler" class="services-section">
+            <h2>Hizmetlerimiz</h2>
+            <div class="service-grid">
+                
+                <!-- ARTICLE (Bağımsız İçerik Parçası) -->
+                <article class="service-card">
+                    <img src="seo-hizmeti.jpg" alt="SEO Optimizasyon İkonu" width="60" height="60">
+                    <h3>SEO Optimizasyonu</h3>
+                    <p>Web sitenizin Google ve diğer arama motorlarında üst sıralara gelmesi için teknik altyapı iyileştirmeleri.</p>
+                    <a href="/hizmetler/seo" title="SEO hizmetlerimiz hakkında detaylı bilgi al">Detaylı Bilgi &rarr;</a>
+                </article>
+
+                <article class="service-card">
+                    <img src="mobil-uyumlu.jpg" alt="Mobil Uyumlu Tasarım İkonu" width="60" height="60">
+                    <h3>Mobil Uyumluluk</h3>
+                    <p>Tüm mobil cihazlarda ve tabletlerde kusursuz çalışan, duyarlı (responsive) web tasarımları.</p>
+                    <a href="/hizmetler/mobil-tasarim" title="Mobil tasarım hizmetini incele">Detaylı Bilgi &rarr;</a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 4. FOOTER (Alt Bilgi Alanı) -->
+    <footer id="iletisim" class="site-footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>İletişim Bilgileri</h3>
+                <p>E-posta: <a href="mailto:info@orneklem.com">info@orneklem.com</a></p>
+                <p>Telefon: <a href="tel:+905555555555">+90 (555) 555 55 55</a></p>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Hızlı Bağlantılar</h3>
+                <ul>
+                    <li><a href="/gizlilik-politikasi">Gizlilik Politikası</a></li>
+                    <li><a href="/kullanim-sartlari">Kullanım Şartları</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Örnek Web Tasarım. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

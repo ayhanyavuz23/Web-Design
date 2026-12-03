@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Her Hücresi Farklı Renkte Tablo Örneği - Doğrulanmış Versiyon</title>
+    <style>
+      body {
+        background: #222;
+        color: #fff;
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+
+      table {
+        border-collapse: collapse;
+        border-spacing: 3px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        background-color: rgba(47, 47, 47, 0.8);
+      }
+
+      tr {
+        display: flex;
+      }
+
+      th, td {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 15px;
+        cursor: pointer;
+        text-align: center;
+        vertical-align: middle;
+      }
+
+      th {
+        background-color: #008080; /* Teal */
+        color: #fff;
+      }
+
+      td {
+        color: #fff;
+      }
+
+      /* Her hücreye farklı renk atamaları (Örnekler) */
+      tr:nth-child(1) td:nth-child(1) { background-color: tomato; }
+      tr:nth-child(1) td:nth-child(2) { background-color: orange; }
+      tr:nth-child(1) td:nth-child(3) { background-color: red; }
+
+      tr:nth-child(2) td:nth-child(1) { background-color: darkorange; }
+      tr:nth-child(2) td:nth-child(2) { background-color: crimson; }
+      tr:nth-child(2) td:nth-child(3) { background-color: orangered; }
+    </style>
+</head>
+<body>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Başlık 1</th>
+          <th>Başlık 2</th>
+          <th>Başlık 3</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Hücre 1</td>
+          <td>Hücre 2</td>
+          <td>Hücre 3</td>
+        </tr>
+        <tr>
+          <td>Hücre 4</td>
+          <td>Hücre 5</td>
+          <td>Hücre 6</td>
+        </tr>
+      </tbody>
+    </table>
+
+</body>
+</html>
